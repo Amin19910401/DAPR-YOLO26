@@ -1,0 +1,91 @@
+VERIFYING: D:\DAPR-YOLO26
+
+
+==============================================================================
+  1. EXPECTED FILES
+==============================================================================
+  [OK]   README.md  (paper/repo overview)
+  [OK]   LICENSE  (MIT license)
+  [OK]   requirements.txt  (dependencies)
+  [OK]   .gitignore  (git ignore rules)
+  [OK]   configs/EAGLE/yolo26s_p2_eagle_3head.yaml  (EAGLE 3-head config)
+  [OK]   configs/EAGLE/yolo26s_p2_eagle_4head.yaml  (EAGLE 4-head config)
+  [OK]   configs/EAGLE/yolo26s_p2_dapr_3head_eagle.yaml  (EAGLE DAPR 3-head)
+  [OK]   configs/EAGLE/yolo26s_p2_dapr_4head_eagle.yaml  (EAGLE DAPR 4-head)
+  [OK]   configs/VEDAI/yolo26s_p2_vedai_3head.yaml  (VEDAI 3-head)
+  [OK]   configs/VEDAI/yolo26s_p2_vedai_4head.yaml  (VEDAI 4-head)
+  [OK]   configs/VEDAI/yolo26s_p2_dapr_3head_vedai.yaml  (VEDAI DAPR 3-head)
+  [OK]   configs/VEDAI/yolo26s_p2_dapr_4head_vedai.yaml  (VEDAI DAPR 4-head)
+  [OK]   manifests/runs_summary.csv  (EAGLE 21 runs)
+  [OK]   manifests/checkpoint_fitness_summary.csv  (EAGLE fitness)
+  [OK]   manifests/ancestry_audit.json  (campaign overlap audit)
+  [OK]   manifests/VEDAI/class_mapping.json  (VEDAI class mapping)
+  [OK]   manifests/VEDAI/split_manifest.json  (VEDAI splits)
+  [OK]   manifests/VEDAI/val_counts.json  (VEDAI val counts)
+  [OK]   manifests/VEDAI/runs_summary.csv  (VEDAI 12 runs)
+  [OK]   manifests/VEDAI/checkpoint_fitness_summary.csv  (VEDAI fitness)
+  [OK]   scripts/generate_splits.py  (EAGLE split generator)
+  [OK]   scripts/filter_original_test.py  (EAGLE original filter)
+  [MISS] scripts/convert_eagle_obb_to_hbb.py  (EAGLE HBB converter)
+  [MISS] scripts/convert_vedai_to_yolo.py  (VEDAI converter)
+  [MISS] scripts/generate_vedai_splits.py  (VEDAI split generator)
+  [OK]   ultralytics/nn/modules/block.py  (DAPR_only_v3 + ablations)
+  [OK]   results/VEDAI/all_runs.json  (VEDAI per-run results)
+  [OK]   results/VEDAI/per_class_test.csv  (VEDAI per-class)
+  [OK]   results/VEDAI/summary.csv  (VEDAI summary)
+  [OK]   docs/VEDAI_README.md  (VEDAI readme)
+  [OK]   splits/README.md  (split docs)
+
+  Result: 28/31 present, 3 missing
+
+==============================================================================
+  2. FORBIDDEN FILES
+==============================================================================
+  [OK] no forbidden files
+
+==============================================================================
+  3. RUN COUNTS
+==============================================================================
+  [WARN] manifests/runs_summary.csv: 7 rows (paper: 21)
+  [OK] manifests/VEDAI/runs_summary.csv: 12 rows (paper: 12)
+
+==============================================================================
+  4. VEDAI summary.csv — Rare/Frequent columns
+==============================================================================
+  Rows: 4
+  Has Rare column:     OK
+  Has Frequent column: OK
+  Columns: architecture, val_mAP50_95, val_std, test_mAP50_95, test_std, n, test_rare_mAP50_95, test_frequent_mAP50_95
+
+==============================================================================
+  5. ultralytics/nn/modules/block.py
+==============================================================================
+  [OK] class DAPR_only_v3
+  [OK] class DAPR_noPosition
+  [OK] class DAPR_noDelta
+  [OK] class DAPR_noGate
+  [OK] class DAPR_noClassPart
+  File size: 24876 bytes
+
+==============================================================================
+  6. GIT STATUS
+==============================================================================
+  [WARN] uncommitted changes:
+    ?? verify.txt
+    ?? verify_final.py
+  Tags: ['v1.0-submission', 'v1.1-vedai']
+  [OK] tag v1.0-submission
+
+==============================================================================
+  7. WEIGHTS (.pt) — should be in GitHub Releases, not Git
+==============================================================================
+  [INFO] no .pt files in repo (expected — use GitHub Releases)
+  [OK] .gitignore has *.pt
+
+==============================================================================
+  SUMMARY
+==============================================================================
+  PROBLEMS FOUND:
+    - 3 expected files missing
+
+  Fix the [MISS]/[WARN] lines above, then re-run.
