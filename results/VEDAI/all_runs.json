@@ -1,0 +1,542 @@
+[
+  {
+    "architecture": "YOLO26s-P2-4Head",
+    "seed": 7,
+    "is_dapr": false,
+    "folder": "YOLO26s-P2-4Head_VEDAI_seed7_20261213_081542",
+    "best_pt": "D:\\YOLO26_VEDAI_Q1\\YOLO26s-P2-4Head_VEDAI_seed7_20261213_081542\\weights\\best.pt",
+    "epochs_total": 385,
+    "best_epoch": 335,
+    "params": 9667624,
+    "val": {
+      "mAP50": 0.6641,
+      "mAP50-95": 0.4207,
+      "P": 0.6651,
+      "R": 0.6112,
+      "per_class": [
+        0.4857,
+        0.3902,
+        0.5097,
+        0.5519,
+        0.2237,
+        0.3534,
+        0.3177,
+        0.4288,
+        0.5254
+      ]
+    },
+    "test": {
+      "mAP50": 0.6792,
+      "mAP50-95": 0.4303,
+      "P": 0.6968,
+      "R": 0.6228,
+      "per_class": [
+        0.3928,
+        0.3265,
+        0.5,
+        0.5764,
+        0.2864,
+        0.4211,
+        0.4109,
+        0.4331,
+        0.5256
+      ]
+    },
+    "duration_sec": 11830
+  },
+  {
+    "architecture": "DAPR-YOLO26-4Head",
+    "seed": 7,
+    "is_dapr": true,
+    "folder": "DAPR-YOLO26-4Head_VEDAI_seed7_20261213_113252",
+    "best_pt": "D:\\YOLO26_VEDAI_Q1\\DAPR-YOLO26-4Head_VEDAI_seed7_20261213_113252\\weights\\best.pt",
+    "epochs_total": 313,
+    "best_epoch": 263,
+    "params": 9764357,
+    "val": {
+      "mAP50": 0.7081,
+      "mAP50-95": 0.4326,
+      "P": 0.7454,
+      "R": 0.6156,
+      "per_class": [
+        0.425,
+        0.4072,
+        0.5469,
+        0.5549,
+        0.2708,
+        0.3552,
+        0.3715,
+        0.4173,
+        0.5445
+      ]
+    },
+    "test": {
+      "mAP50": 0.7145,
+      "mAP50-95": 0.4525,
+      "P": 0.7603,
+      "R": 0.6169,
+      "per_class": [
+        0.3745,
+        0.321,
+        0.5268,
+        0.601,
+        0.1998,
+        0.4454,
+        0.3983,
+        0.6585,
+        0.5468
+      ]
+    },
+    "duration_sec": 9879
+  },
+  {
+    "architecture": "YOLO26s-P2-3Head",
+    "seed": 7,
+    "is_dapr": false,
+    "folder": "YOLO26s-P2-3Head_VEDAI_seed7_20261213_141732",
+    "best_pt": "D:\\YOLO26_VEDAI_Q1\\YOLO26s-P2-3Head_VEDAI_seed7_20261213_141732\\weights\\best.pt",
+    "epochs_total": 354,
+    "best_epoch": 304,
+    "params": 6993166,
+    "val": {
+      "mAP50": 0.6808,
+      "mAP50-95": 0.4309,
+      "P": 0.736,
+      "R": 0.5725,
+      "per_class": [
+        0.5109,
+        0.3739,
+        0.4801,
+        0.5623,
+        0.2862,
+        0.3633,
+        0.2893,
+        0.4967,
+        0.5154
+      ]
+    },
+    "test": {
+      "mAP50": 0.6434,
+      "mAP50-95": 0.3906,
+      "P": 0.6617,
+      "R": 0.585,
+      "per_class": [
+        0.2944,
+        0.2542,
+        0.4415,
+        0.5833,
+        0.2082,
+        0.4016,
+        0.3635,
+        0.4181,
+        0.551
+      ]
+    },
+    "duration_sec": 10178
+  },
+  {
+    "architecture": "DAPR-YOLO26-3Head",
+    "seed": 7,
+    "is_dapr": true,
+    "folder": "DAPR-YOLO26-3Head_VEDAI_seed7_20261213_170710",
+    "best_pt": "D:\\YOLO26_VEDAI_Q1\\DAPR-YOLO26-3Head_VEDAI_seed7_20261213_170710\\weights\\best.pt",
+    "epochs_total": 400,
+    "best_epoch": 358,
+    "params": 7089899,
+    "val": {
+      "mAP50": 0.7021,
+      "mAP50-95": 0.4408,
+      "P": 0.7254,
+      "R": 0.6452,
+      "per_class": [
+        0.4321,
+        0.3892,
+        0.5322,
+        0.5569,
+        0.2777,
+        0.3618,
+        0.3735,
+        0.5166,
+        0.5269
+      ]
+    },
+    "test": {
+      "mAP50": 0.6871,
+      "mAP50-95": 0.4356,
+      "P": 0.6449,
+      "R": 0.6619,
+      "per_class": [
+        0.2769,
+        0.4328,
+        0.4705,
+        0.5952,
+        0.2489,
+        0.4321,
+        0.4212,
+        0.498,
+        0.5445
+      ]
+    },
+    "duration_sec": 11669
+  },
+  {
+    "architecture": "YOLO26s-P2-4Head",
+    "seed": 42,
+    "is_dapr": false,
+    "folder": "YOLO26s-P2-4Head_VEDAI_seed42_20261213_202139",
+    "best_pt": "D:\\YOLO26_VEDAI_Q1\\YOLO26s-P2-4Head_VEDAI_seed42_20261213_202139\\weights\\best.pt",
+    "epochs_total": 369,
+    "best_epoch": 319,
+    "params": 9667624,
+    "val": {
+      "mAP50": 0.712,
+      "mAP50-95": 0.4201,
+      "P": 0.6927,
+      "R": 0.6697,
+      "per_class": [
+        0.353,
+        0.4172,
+        0.5172,
+        0.5434,
+        0.2464,
+        0.3544,
+        0.3004,
+        0.4993,
+        0.55
+      ]
+    },
+    "test": {
+      "mAP50": 0.6532,
+      "mAP50-95": 0.4067,
+      "P": 0.7017,
+      "R": 0.5779,
+      "per_class": [
+        0.2999,
+        0.3381,
+        0.4737,
+        0.5802,
+        0.1861,
+        0.3996,
+        0.3751,
+        0.4733,
+        0.5339
+      ]
+    },
+    "duration_sec": 11323
+  },
+  {
+    "architecture": "DAPR-YOLO26-4Head",
+    "seed": 42,
+    "is_dapr": true,
+    "folder": "DAPR-YOLO26-4Head_VEDAI_seed42_20261213_233023",
+    "best_pt": "D:\\YOLO26_VEDAI_Q1\\DAPR-YOLO26-4Head_VEDAI_seed42_20261213_233023\\weights\\best.pt",
+    "epochs_total": 258,
+    "best_epoch": 208,
+    "params": 9764357,
+    "val": {
+      "mAP50": 0.6483,
+      "mAP50-95": 0.3992,
+      "P": 0.6508,
+      "R": 0.5909,
+      "per_class": [
+        0.4471,
+        0.3254,
+        0.5286,
+        0.5123,
+        0.2169,
+        0.2995,
+        0.2558,
+        0.5323,
+        0.4753
+      ]
+    },
+    "test": {
+      "mAP50": 0.6561,
+      "mAP50-95": 0.4065,
+      "P": 0.5771,
+      "R": 0.6659,
+      "per_class": [
+        0.4134,
+        0.2424,
+        0.5213,
+        0.539,
+        0.2173,
+        0.3993,
+        0.3397,
+        0.4669,
+        0.519
+      ]
+    },
+    "duration_sec": 8063
+  },
+  {
+    "architecture": "YOLO26s-P2-3Head",
+    "seed": 42,
+    "is_dapr": false,
+    "folder": "YOLO26s-P2-3Head_VEDAI_seed42_20261214_014446",
+    "best_pt": "D:\\YOLO26_VEDAI_Q1\\YOLO26s-P2-3Head_VEDAI_seed42_20261214_014446\\weights\\best.pt",
+    "epochs_total": 400,
+    "best_epoch": 362,
+    "params": 6993166,
+    "val": {
+      "mAP50": 0.7184,
+      "mAP50-95": 0.4396,
+      "P": 0.7569,
+      "R": 0.6144,
+      "per_class": [
+        0.4167,
+        0.3655,
+        0.5194,
+        0.5661,
+        0.3082,
+        0.3556,
+        0.3702,
+        0.51,
+        0.5447
+      ]
+    },
+    "test": {
+      "mAP50": 0.7035,
+      "mAP50-95": 0.4228,
+      "P": 0.7218,
+      "R": 0.6333,
+      "per_class": [
+        0.321,
+        0.3066,
+        0.4729,
+        0.5725,
+        0.2216,
+        0.4206,
+        0.411,
+        0.5552,
+        0.5242
+      ]
+    },
+    "duration_sec": 11417
+  },
+  {
+    "architecture": "DAPR-YOLO26-3Head",
+    "seed": 42,
+    "is_dapr": true,
+    "folder": "DAPR-YOLO26-3Head_VEDAI_seed42_20261214_045504",
+    "best_pt": "D:\\YOLO26_VEDAI_Q1\\DAPR-YOLO26-3Head_VEDAI_seed42_20261214_045504\\weights\\best.pt",
+    "epochs_total": 372,
+    "best_epoch": 322,
+    "params": 7089899,
+    "val": {
+      "mAP50": 0.6449,
+      "mAP50-95": 0.4008,
+      "P": 0.666,
+      "R": 0.5668,
+      "per_class": [
+        0.3632,
+        0.3326,
+        0.5267,
+        0.5345,
+        0.2465,
+        0.3365,
+        0.3873,
+        0.3765,
+        0.5035
+      ]
+    },
+    "test": {
+      "mAP50": 0.644,
+      "mAP50-95": 0.4078,
+      "P": 0.6489,
+      "R": 0.6328,
+      "per_class": [
+        0.3268,
+        0.3378,
+        0.4785,
+        0.5645,
+        0.227,
+        0.4156,
+        0.3969,
+        0.4505,
+        0.473
+      ]
+    },
+    "duration_sec": 10785
+  },
+  {
+    "architecture": "YOLO26s-P2-4Head",
+    "seed": 123,
+    "is_dapr": false,
+    "folder": "YOLO26s-P2-4Head_VEDAI_seed123_20261214_075449",
+    "best_pt": "D:\\YOLO26_VEDAI_Q1\\YOLO26s-P2-4Head_VEDAI_seed123_20261214_075449\\weights\\best.pt",
+    "epochs_total": 387,
+    "best_epoch": 337,
+    "params": 9667624,
+    "val": {
+      "mAP50": 0.6827,
+      "mAP50-95": 0.4169,
+      "P": 0.7146,
+      "R": 0.6032,
+      "per_class": [
+        0.4299,
+        0.3299,
+        0.4902,
+        0.545,
+        0.2293,
+        0.3469,
+        0.3452,
+        0.5019,
+        0.5341
+      ]
+    },
+    "test": {
+      "mAP50": 0.6548,
+      "mAP50-95": 0.405,
+      "P": 0.674,
+      "R": 0.6392,
+      "per_class": [
+        0.1928,
+        0.2533,
+        0.4781,
+        0.5772,
+        0.1911,
+        0.4484,
+        0.4523,
+        0.5169,
+        0.5349
+      ]
+    },
+    "duration_sec": 11839
+  },
+  {
+    "architecture": "DAPR-YOLO26-4Head",
+    "seed": 123,
+    "is_dapr": true,
+    "folder": "DAPR-YOLO26-4Head_VEDAI_seed123_20261214_111209",
+    "best_pt": "D:\\YOLO26_VEDAI_Q1\\DAPR-YOLO26-4Head_VEDAI_seed123_20261214_111209\\weights\\best.pt",
+    "epochs_total": 400,
+    "best_epoch": 387,
+    "params": 9764357,
+    "val": {
+      "mAP50": 0.7118,
+      "mAP50-95": 0.4506,
+      "P": 0.8184,
+      "R": 0.6047,
+      "per_class": [
+        0.4546,
+        0.3449,
+        0.4992,
+        0.5776,
+        0.3017,
+        0.4125,
+        0.3553,
+        0.5525,
+        0.5568
+      ]
+    },
+    "test": {
+      "mAP50": 0.6965,
+      "mAP50-95": 0.4394,
+      "P": 0.8045,
+      "R": 0.5782,
+      "per_class": [
+        0.2732,
+        0.3242,
+        0.5094,
+        0.5841,
+        0.2347,
+        0.4577,
+        0.4206,
+        0.6045,
+        0.5464
+      ]
+    },
+    "duration_sec": 12491
+  },
+  {
+    "architecture": "YOLO26s-P2-3Head",
+    "seed": 123,
+    "is_dapr": false,
+    "folder": "YOLO26s-P2-3Head_VEDAI_seed123_20261214_144021",
+    "best_pt": "D:\\YOLO26_VEDAI_Q1\\YOLO26s-P2-3Head_VEDAI_seed123_20261214_144021\\weights\\best.pt",
+    "epochs_total": 350,
+    "best_epoch": 300,
+    "params": 6993166,
+    "val": {
+      "mAP50": 0.6898,
+      "mAP50-95": 0.441,
+      "P": 0.7438,
+      "R": 0.5801,
+      "per_class": [
+        0.5743,
+        0.3777,
+        0.4965,
+        0.5344,
+        0.2972,
+        0.393,
+        0.3286,
+        0.459,
+        0.5081
+      ]
+    },
+    "test": {
+      "mAP50": 0.6463,
+      "mAP50-95": 0.3931,
+      "P": 0.5986,
+      "R": 0.6219,
+      "per_class": [
+        0.4024,
+        0.2468,
+        0.4279,
+        0.5518,
+        0.2545,
+        0.3732,
+        0.4027,
+        0.4186,
+        0.4598
+      ]
+    },
+    "duration_sec": 10003
+  },
+  {
+    "architecture": "DAPR-YOLO26-3Head",
+    "seed": 123,
+    "is_dapr": true,
+    "folder": "DAPR-YOLO26-3Head_VEDAI_seed123_20261214_172704",
+    "best_pt": "D:\\YOLO26_VEDAI_Q1\\DAPR-YOLO26-3Head_VEDAI_seed123_20261214_172704\\weights\\best.pt",
+    "epochs_total": 400,
+    "best_epoch": 370,
+    "params": 7089899,
+    "val": {
+      "mAP50": 0.7224,
+      "mAP50-95": 0.4466,
+      "P": 0.7516,
+      "R": 0.6649,
+      "per_class": [
+        0.4247,
+        0.3773,
+        0.5077,
+        0.5764,
+        0.3132,
+        0.4289,
+        0.3493,
+        0.5049,
+        0.5369
+      ]
+    },
+    "test": {
+      "mAP50": 0.6929,
+      "mAP50-95": 0.431,
+      "P": 0.7067,
+      "R": 0.6576,
+      "per_class": [
+        0.3343,
+        0.341,
+        0.4851,
+        0.5941,
+        0.2019,
+        0.4374,
+        0.4158,
+        0.5326,
+        0.537
+      ]
+    },
+    "duration_sec": 11590
+  }
+]

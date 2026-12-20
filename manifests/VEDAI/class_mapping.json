@@ -1,0 +1,38 @@
+{
+  "plane": {
+    "original_id": 31,
+    "standard_id": 0
+  },
+  "boat": {
+    "original_id": 23,
+    "standard_id": 1
+  },
+  "camping_car": {
+    "original_id": 5,
+    "standard_id": 2
+  },
+  "car": {
+    "original_id": 1,
+    "standard_id": 3
+  },
+  "pickup": {
+    "original_id": 10,
+    "standard_id": 4
+  },
+  "tractor": {
+    "original_id": 4,
+    "standard_id": 5
+  },
+  "truck": {
+    "original_id": 2,
+    "standard_id": 6
+  },
+  "van": {
+    "original_id": 9,
+    "standard_id": 7
+  },
+  "other": {
+    "original_id": 11,
+    "standard_id": 8
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "n_val_images": 189,
+  "classes": {
+    "plane": 16,
+    "boat": 28,
+    "camping_car": 56,
+    "car": 210,
+    "pickup": 31,
+    "tractor": 29,
+    "truck": 49,
+    "van": 15,
+    "other": 172
+  },
+  "total_instances": 606
+}

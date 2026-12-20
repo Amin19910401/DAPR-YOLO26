@@ -1,0 +1,64 @@
+APPLY | repo=D:\DAPR-YOLO26 | vedai=D:\VEDAI_GitHub_Artifacts
+
+==============================================================================
+  FIX 1: Deduplicate VEDAI runs (keep highest fitness per model+seed)
+==============================================================================
+  Total runs: 12 | groups: 12 | keep: 12 | remove: 0
+  Saved: runs_summary.csv (12), fitness (12)
+
+==============================================================================
+  FIX 2: Expand summary.csv with Rare/Frequent
+==============================================================================
+  per_class_test.csv: 36 rows, cols=['architecture', 'class', 'class_id', 'AP50-95_mean', 'AP50-95_std', 'n_seeds']
+  Columns: model=architecture, class=class, value=AP50-95_mean
+    DAPR-YOLO26-3H: rare=0.3652, freq=0.4725
+    DAPR-YOLO26-4H: rare=0.3954, freq=0.4627
+    YOLO26s-P2-3Head: rare=0.3575, freq=0.4380
+    YOLO26s-P2-4Head: rare=0.3534, freq=0.4624
+  Saved: summary.csv updated
+
+==============================================================================
+  FIX 3: Delete figures/vedai_sample_scenes.png
+==============================================================================
+  [OK] not present
+
+==============================================================================
+  MERGE: Copy VEDAI + EAGLE configs into repo
+==============================================================================
+  [NEW] configs/VEDAI/yolo26s_p2_dapr_3head_vedai.yaml
+  [NEW] configs/VEDAI/yolo26s_p2_dapr_4head_vedai.yaml
+  [NEW] configs/VEDAI/yolo26s_p2_vedai_3head.yaml
+  [NEW] configs/VEDAI/yolo26s_p2_vedai_4head.yaml
+  [NEW] manifests/VEDAI/checkpoint_fitness_summary.csv
+  [NEW] manifests/VEDAI/class_mapping.json
+  [NEW] manifests/VEDAI/runs_summary.csv
+  [NEW] manifests/VEDAI/split_manifest.json
+  [NEW] manifests/VEDAI/val_counts.json
+  [NEW] results/VEDAI/all_runs.json
+  [NEW] results/VEDAI/per_class_test.csv
+  [NEW] results/VEDAI/summary.csv
+  [NEW] configs/EAGLE/yolo26s_p2_dapr_3head_eagle.yaml
+  [NEW] configs/EAGLE/yolo26s_p2_dapr_4head_eagle.yaml
+  [NEW] configs/EAGLE/yolo26s_p2_eagle_3head.yaml
+  [NEW] configs/EAGLE/yolo26s_p2_eagle_4head.yaml
+  [NEW] docs/VEDAI_README.md
+
+==============================================================================
+  BLOCK.PY: utils/dapr.py -> ultralytics/nn/modules/block.py
+==============================================================================
+  [NEW] ultralytics/nn/modules/block.py
+  Copied. Verify DAPR_only_v3 + ablation variants exist.
+
+==============================================================================
+  DONE
+==============================================================================
+
+Next:
+  1. Review output, then re-run WITHOUT --dry-run
+  2. git status; git diff
+  3. Still manual (if you have them):
+     - scripts/convert_eagle_obb_to_hbb.py
+     - scripts/convert_vedai_to_yolo.py
+     - results/EAGLE/
+     - .pt weights -> GitHub Releases
+
