@@ -16,9 +16,9 @@ DAPR is a lightweight feature-refinement module integrated into YOLO26 for effic
 
 | Model | mAP@0.5 | mAP@0.5:0.95 | Params (M) | Latency (ms) |
 |-------|---------|--------------|------------|--------------|
-| YOLO26s | 0.762 | 0.506 | 9.95 | 5.10 |
-| YOLO26s-P2 | 0.778 | 0.524 | 9.66 | 6.25 |
-| **DAPR-YOLO26 (3-head)** | **0.783** | **0.532** | **7.18** | **6.67** |
+| YOLO26s | 0.767 | 0.509 | 9.95 | 5.72 |
+| YOLO26s-P2 | 0.784 | 0.528 | 9.66 | 7.15 |
+| **DAPR-YOLO26 (3-head)** | **0.788** | **0.536** | **7.18** | **7.62** |
 
 ---
 
@@ -30,11 +30,11 @@ cd DAPR-YOLO26
 pip install -r requirements.txt
 ```
 
-**Note:** The custom DAPR module is defined in `utils/dapr.py`. To use it, place this file inside the Ultralytics package directory as `dapr.py`:
+**Note:** The custom DAPR module is defined in `ultralytics/nn/modules/block.py`. To use it, place this file inside the Ultralytics package directory as `dapr.py`:
 
 ```bash
 # Linux / macOS
-cp utils/dapr.py <python_env>/site-packages/ultralytics/nn/modules/dapr.py
+cp ultralytics/nn/modules/block.py <python_env>/site-packages/ultralytics/nn/modules/dapr.py
 
 # Windows
 copy utils\dapr.py <python_env>\Lib\site-packages\ultralytics\nn\modules\dapr.py
@@ -120,7 +120,7 @@ DAPR-YOLO26/
 ├── requirements.txt
 ├── .gitignore
 ├── configs/
-│   └── dapr_yolo26s_3head.yaml
+│   └── configs/EAGLE/yolo26s_p2_dapr_3head_eagle.yaml
 ├── src/
 │   └── train.py
 └── utils/
@@ -131,7 +131,7 @@ DAPR-YOLO26/
 
 ## Ablation Variants
 
-The `utils/dapr.py` file provides the following ablation variants:
+The `ultralytics/nn/modules/block.py` file provides the following ablation variants:
 
 - `DAPR_only_v3` — full model (main contribution)
 - `DAPR_noDelta` — ablation without adaptive prototype offset
@@ -144,10 +144,9 @@ The `utils/dapr.py` file provides the following ablation variants:
 ## Citation
 
 ```bibtex
-@article{doustali2026dapr,
+@misc{doustali2026dapr,
   title   = {DAPR: Dynamic Adaptive Prototype-based Refinement for Efficient Small Object Detection in Aerial Images},
   author  = {Doustali, Amin and Hasanlou, Mahdi and Sharifi, Alireza},
-  journal = {IEEE Transactions on Geoscience and Remote Sensing},
   year    = {2026}
 }
 ```
