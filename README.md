@@ -12,7 +12,7 @@ DAPR (Dynamic Adaptive Prototype-based Refinement) is a lightweight feature-refi
 
 ### EAGLE benchmark (2-class: Car, Truck)
 
-Mean ± std over three random seeds (7, 42, 123). Latency is the IQR-filtered median over 45 measurements on a single NVIDIA RTX 4070 GPU (FP32, batch 1, model-only forward pass).
+Mean ± std over three random seeds (7, 42, 123). Latency: IQR-filtered median over 45 measurements on a single NVIDIA RTX 4070 GPU (FP32, batch 1, model-only forward pass).
 
 | Model | Head | mAP50 | mAP50–95 | Params (M) | GFLOPs | Latency (ms) | FPS |
 |---|---|---|---|---|---|---|---|
