@@ -83,11 +83,11 @@ nc: 2
 names: ['car', 'truck']
 ```
 
-HBB annotations are generated from the original OBB annotations via `scripts/convert_eagle_obb_to_hbb.py`. Images and raw labels are not redistributed here.
+HBB annotations are generated from the original OBB annotations using the conversion script provided in the Supplementary Material. Images and raw labels are not redistributed here.
 
 ### VEDAI (9-class generalization)
 
-See `docs/VEDAI_README.md`. Conversion and split scripts are in `scripts/`.
+See `docs/VEDAI_README.md`. Conversion and split scripts are provided in the Supplementary Material.
 
 ## Training
 
@@ -154,10 +154,7 @@ DAPR-YOLO26/
 │       └── checkpoint_fitness_summary.csv
 ├── scripts/
 │   ├── generate_splits.py
-│   ├── filter_original_test.py
-│   ├── convert_eagle_obb_to_hbb.py
-│   ├── convert_vedai_to_yolo.py
-│   └── generate_vedai_splits.py
+│   └── filter_original_test.py
 ├── ultralytics/nn/modules/block.py
 ├── src/train.py
 ├── results/
