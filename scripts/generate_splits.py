@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+
 """
 Generate split manifest files (train.txt, val.txt, test_original.txt)
 from the EAGLE HBB-converted dataset.
@@ -34,23 +34,23 @@ def main():
     print("Generating split manifests...")
     print()
 
-    # Train
+
     train_files = list_files("train")
     write_manifest("train", train_files)
 
-    # Validation
+
     val_files = list_files("val")
     write_manifest("val", val_files)
 
-    # Test (all)
+
     test_all = list_files("test")
     print(f"[INFO] Total test files: {len(test_all)}")
 
-    # Test (original only)
+
     test_original = [f for f in test_all if "_original_" in f]
     write_manifest("test_original", test_original)
 
-    # Test (transformed)
+
     test_transformed = [f for f in test_all if "_original_" not in f]
     print(f"[INFO] Test transformed files: {len(test_transformed)}")
 

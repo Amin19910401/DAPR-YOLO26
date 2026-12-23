@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+
 """
 Training pipeline for DAPR-YOLO26 on the two-class EAGLE benchmark.
 
@@ -31,9 +31,9 @@ from ultralytics import YOLO
 from scipy import stats
 
 
-# =================================================================================
-# Configuration
-# =================================================================================
+
+
+
 
 RANDOM_SEED = 42
 NEW_SEEDS = [7, 42, 123]
@@ -69,9 +69,9 @@ ARCHITECTURES = [
 ]
 
 
-# =================================================================================
-# Utilities
-# =================================================================================
+
+
+
 
 def set_seed(seed=42):
     random.seed(seed)
@@ -165,9 +165,9 @@ def check_files():
     return all_ok
 
 
-# =================================================================================
-# Hyperparameters
-# =================================================================================
+
+
+
 
 def save_hyperparameters(results_dir):
     hyperparams = {
@@ -210,9 +210,9 @@ def save_hyperparameters(results_dir):
     return hyperparams
 
 
-# =================================================================================
-# Measurement utilities
-# =================================================================================
+
+
+
 
 def get_model_params_and_flops(model_path, imgsz=640):
     print("\nComputing Params and GFLOPs...")
@@ -283,9 +283,9 @@ def measure_fps_on_real_images(model_path, data_yaml, imgsz=640, num_samples=30)
     return fps, fps_std
 
 
-# =================================================================================
-# Training
-# =================================================================================
+
+
+
 
 def train_model_for_size(arch_config, imgsz_config, results_dir, seed=42):
     imgsz = imgsz_config['imgsz']
@@ -441,9 +441,9 @@ def train_model_for_size(arch_config, imgsz_config, results_dir, seed=42):
         return None
 
 
-# =================================================================================
-# Report generation
-# =================================================================================
+
+
+
 
 def generate_confusion_matrix(project_path, output_dir, model_name, imgsz):
     print(f"\nCopying Confusion Matrix for {model_name} (imgsz={imgsz})...")
@@ -537,9 +537,9 @@ def generate_sample_detections(project_path, data_yaml, output_dir, model_name, 
         print_warning(f"Error generating sample detections: {e}")
 
 
-# =================================================================================
-# HTML reports
-# =================================================================================
+
+
+
 
 def create_individual_report(result, output_dir):
     f1 = 2 * (result['test_precision'] * result['test_recall']) / (
@@ -794,9 +794,9 @@ def generate_latex_table(all_results, output_dir):
     print_success(f"LaTeX table saved: {tex_path}")
 
 
-# =================================================================================
-# Main
-# =================================================================================
+
+
+
 
 def main():
     print_header("DAPR-YOLO26 Training on EAGLE (2 classes: car, truck)")

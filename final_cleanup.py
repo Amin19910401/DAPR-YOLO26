@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+
 """final_cleanup.py — removes extra files, updates README, commits, pushes, moves tag, prints hash."""
 import subprocess, sys
 from pathlib import Path
@@ -14,7 +14,7 @@ def run(cmd, check=True):
         print("FAILED:", cmd); sys.exit(1)
     return r
 
-# --- Step 1: remove extra files from git
+
 print("=" * 78); print("STEP 1: Remove extra files"); print("=" * 78)
 for f in ["fix_all_readme.py", "configs/dapr_yolo26s_3head.yaml"]:
     if (REPO / f).exists():
@@ -22,7 +22,7 @@ for f in ["fix_all_readme.py", "configs/dapr_yolo26s_3head.yaml"]:
     else:
         run(["git", "rm", "--cached", f], check=False)
 
-# --- Step 2: compare utils/dapr.py vs block.py
+
 print("\n" + "=" * 78); print("STEP 2: Compare utils/dapr.py vs block.py"); print("=" * 78)
 u = REPO / "utils/dapr.py"
 b = REPO / "ultralytics/nn/modules/block.py"
@@ -36,7 +36,7 @@ if u.exists() and b.exists():
 else:
     print("  One missing; skipping")
 
-# --- Step 3: write README
+
 print("\n" + "=" * 78); print("STEP 3: Write README"); print("=" * 78)
 
 README = r'''# DAPR-YOLO26: A Dynamic Adaptive Prototype-Based Refinement Module for Real-Time Efficient Small Vehicle Detection in Aerial Imagery

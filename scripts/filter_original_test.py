@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+
 """
 Deterministic filter to extract the 2,551 original test images from the
 EAGLE test partition. The filter matches the '_original_' token in filenames.
