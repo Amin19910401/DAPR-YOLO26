@@ -1,0 +1,50 @@
+{
+  "note": "Per-seed results for the three models reported in Table 11 of the paper. For the remaining four models (YOLO26s-P2-4Head, DAPR-YOLO26-4Head, YOLO11s, YOLO12s), only mean ± std from Table 10 are available in summary.csv.",
+  "runs": [
+    {
+      "architecture": "YOLO26s",
+      "seed": 7,
+      "test_mAP50_95": 0.5057
+    },
+    {
+      "architecture": "YOLO26s",
+      "seed": 42,
+      "test_mAP50_95": 0.5137
+    },
+    {
+      "architecture": "YOLO26s",
+      "seed": 123,
+      "test_mAP50_95": 0.5088
+    },
+    {
+      "architecture": "YOLO26s-P2-3Head",
+      "seed": 7,
+      "test_mAP50_95": 0.5261
+    },
+    {
+      "architecture": "YOLO26s-P2-3Head",
+      "seed": 42,
+      "test_mAP50_95": 0.5303
+    },
+    {
+      "architecture": "YOLO26s-P2-3Head",
+      "seed": 123,
+      "test_mAP50_95": 0.5293
+    },
+    {
+      "architecture": "DAPR-YOLO26-3Head",
+      "seed": 7,
+      "test_mAP50_95": 0.5345
+    },
+    {
+      "architecture": "DAPR-YOLO26-3Head",
+      "seed": 42,
+      "test_mAP50_95": 0.5355
+    },
+    {
+      "architecture": "DAPR-YOLO26-3Head",
+      "seed": 123,
+      "test_mAP50_95": 0.5373
+    }
+  ]
+}
